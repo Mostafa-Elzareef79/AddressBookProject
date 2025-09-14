@@ -1,0 +1,22 @@
+E:\Projects\CrudOperationCQRS\ClassLibrary3\bin\Debug\net8.0\shared.deps.json
+E:\Projects\CrudOperationCQRS\ClassLibrary3\bin\Debug\net8.0\shared.dll
+E:\Projects\CrudOperationCQRS\ClassLibrary3\bin\Debug\net8.0\shared.pdb
+E:\Projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\shared.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\shared.AssemblyInfoInputs.cache
+E:\Projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\shared.AssemblyInfo.cs
+E:\Projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\shared.csproj.CoreCompileInputs.cache
+E:\Projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\shared.dll
+E:\Projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\refint\shared.dll
+E:\Projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\shared.pdb
+E:\Projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\ref\shared.dll
+K:\my projects\CrudOperationCQRS\ClassLibrary3\bin\Debug\net8.0\shared.deps.json
+K:\my projects\CrudOperationCQRS\ClassLibrary3\bin\Debug\net8.0\shared.dll
+K:\my projects\CrudOperationCQRS\ClassLibrary3\bin\Debug\net8.0\shared.pdb
+K:\my projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\shared.GeneratedMSBuildEditorConfig.editorconfig
+K:\my projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\shared.AssemblyInfoInputs.cache
+K:\my projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\shared.AssemblyInfo.cs
+K:\my projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\shared.csproj.CoreCompileInputs.cache
+K:\my projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\shared.dll
+K:\my projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\refint\shared.dll
+K:\my projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\shared.pdb
+K:\my projects\CrudOperationCQRS\ClassLibrary3\obj\Debug\net8.0\ref\shared.dll

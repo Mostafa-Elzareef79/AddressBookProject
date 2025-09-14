@@ -1,0 +1,116 @@
+<div class="address-book-container">
+
+  <!-- ✅ كارد البحث -->
+  <mat-card class="search-card">
+    <form [formGroup]="searchForm" (ngSubmit)="onserach()" class="search-form">
+      <div fxLayout="row wrap" fxLayoutGap="16px">
+
+        <!-- Full Name -->
+        <mat-form-field appearance="outline" fxFlex="50">
+          <mat-label>Full Name</mat-label>
+          <input matInput formControlName="FullName" />
+        </mat-form-field>
+
+        <!-- أزرار Search / Filter / Add -->
+        <div fxFlex="50" fxLayoutAlign="end center" fxLayoutGap="8px">
+          <button mat-flat-button color="primary" type="submit">
+            <mat-icon>search</mat-icon> Search
+          </button>
+          <button mat-stroked-button color="accent" type="button" (click)="toggleAdvancedSearch()">
+            <mat-icon>tune</mat-icon> Filter
+          </button>
+          <button mat-flat-button color="accent" type="button" (click)="openAddAddressBookForm()">
+            <mat-icon>add</mat-icon> Add New
+          </button>
+          <button mat-flat-button color="accent" class="btn-export" type="button" (click)="exportToExcel()">
+            <mat-icon>table_view</mat-icon>
+            Export
+          </button>
+        </div>
+
+        <!-- ✅ الحقول المتقدمة -->
+        <ng-container *ngIf="showAdvancedSearch">
+
+          <!-- Mobile Number -->
+          <mat-form-field appearance="outline" fxFlex="50">
+            <mat-label>Mobile Number</mat-label>
+            <input matInput formControlName="MobileNumber" />
+          </mat-form-field>
+
+          <!-- Email -->
+          <mat-form-field appearance="outline" fxFlex="50">
+            <mat-label>Email</mat-label>
+            <input matInput formControlName="Email" />
+          </mat-form-field>
+
+          <!-- Date Of Birth From -->
+          <mat-form-field appearance="outline" fxFlex="50">
+            <mat-label>Date of Birth From</mat-label>
+            <input matInput [matDatepicker]="fromPicker" formControlName="DateOfBirthFrom" />
+            <mat-datepicker-toggle matSuffix [for]="fromPicker"></mat-datepicker-toggle>
+            <mat-datepicker #fromPicker></mat-datepicker>
+          </mat-form-field>
+
+          <!-- Date Of Birth To -->
+          <mat-form-field appearance="outline" fxFlex="50">
+            <mat-label>Date of Birth To</mat-label>
+            <input matInput [matDatepicker]="toPicker" formControlName="DateOfBirthTo" />
+            <mat-datepicker-toggle matSuffix [for]="toPicker"></mat-datepicker-toggle>
+            <mat-datepicker #toPicker></mat-datepicker>
+          </mat-form-field>
+
+        </ng-container>
+      </div>
+    </form>
+  </mat-card>
+
+  <!-- ✅ كارد الجدول -->
+  <mat-card class="table-card">
+    <table mat-table [dataSource]="addressBook" class="mat-elevation-z1 full-width-table">
+
+      <ng-container matColumnDef="fullName">
+        <th mat-header-cell *matHeaderCellDef>Full Name</th>
+        <td mat-cell *matCellDef="let row">{{ row.fullName }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="email">
+        <th mat-header-cell *matHeaderCellDef>Email</th>
+        <td mat-cell *matCellDef="let row">{{ row.email }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="mobileNumber">
+        <th mat-header-cell *matHeaderCellDef>Mobile Number</th>
+        <td mat-cell *matCellDef="let row">{{ row.mobileNumber }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="address">
+        <th mat-header-cell *matHeaderCellDef>Address</th>
+        <td mat-cell *matCellDef="let row">{{ row.address }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="dateOfBirth">
+        <th mat-header-cell *matHeaderCellDef>Date Of Birth</th>
+        <td mat-cell *matCellDef="let row">{{ row.dateOfBirth | date:'dd/MM/yyyy' }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="actions">
+        <th mat-header-cell *matHeaderCellDef style="text-align: center">Actions</th>
+        <td mat-cell *matCellDef="let row" class="actions-cell">
+          <button mat-icon-button color="primary" (click)="openViewAddressBookForm(row.id)">
+            <mat-icon>visibility</mat-icon>
+          </button>
+          <button mat-icon-button color="accent" (click)="openEditAddressBookForm(row.id)">
+            <mat-icon>edit</mat-icon>
+          </button>
+          <button mat-icon-button color="warn" (click)="openDeleteDialog(row.id)">
+            <mat-icon>delete</mat-icon>
+          </button>
+        </td>
+      </ng-container>
+
+      <tr mat-header-row *matHeaderRowDef="['fullName', 'email', 'mobileNumber', 'address', 'dateOfBirth', 'actions']"></tr>
+      <tr mat-row *matRowDef="let row; columns: ['fullName', 'email', 'mobileNumber', 'address', 'dateOfBirth', 'actions'];"></tr>
+    </table>
+  </mat-card>
+
+</div>

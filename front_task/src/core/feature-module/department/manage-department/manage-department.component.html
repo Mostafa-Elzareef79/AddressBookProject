@@ -1,0 +1,47 @@
+<div class="toolbar-card">
+  <form [formGroup]="searchForm" class="search-add-form">
+    <mat-form-field appearance="outline" class="search-field">
+      <mat-label>Search</mat-label>
+      <input matInput formControlName="searchText" placeholder="Type to search..." />
+      <button mat-icon-button matSuffix *ngIf="searchForm.get('searchText')?.value" (click)="clearSearch()">
+        <mat-icon>close</mat-icon>
+      </button>
+    </mat-form-field>
+
+    <button mat-raised-button color="accent" class="add-btn" (click)="openDialog('add')">
+      <mat-icon>add</mat-icon>
+      Add Department
+    </button>
+  </form>
+</div>
+
+<div class="table-container">
+  <table class="table" [ngClass]="'responsive-table'">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+        <th style="width: 200px;">Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let dept of filtered">
+        <td>{{ dept.name }}</td>
+        <td>{{ dept.descreption }}</td>
+        <td>
+          <button mat-icon-button (click)="openDialog('view', dept.id)" aria-label="View">
+            <mat-icon>visibility</mat-icon>
+          </button>
+
+          <button mat-icon-button (click)="openDialog('edit', dept.id)" aria-label="Edit">
+            <mat-icon>edit</mat-icon>
+          </button>
+
+          <button mat-icon-button color="warn" (click)="deleteDepartment(dept.id)" aria-label="Delete">
+            <mat-icon>delete</mat-icon>
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

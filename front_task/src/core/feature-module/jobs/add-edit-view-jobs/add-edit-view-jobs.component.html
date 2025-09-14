@@ -1,0 +1,47 @@
+<div class="dialog-header">
+  <h2 class="dialog-title">{{ title }}</h2>
+  <button mat-icon-button class="close-btn" aria-label="Close" (click)="dialogRef.close()">
+    <mat-icon>close</mat-icon>
+  </button>
+</div>
+
+<mat-dialog-content class="dialog-content">
+  <form [formGroup]="form" class="form-container">
+    <!-- Job Title -->
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Job Title</mat-label>
+      <input matInput formControlName="title" placeholder="Enter job title" />
+      <mat-error *ngIf="form.get('title')?.hasError('required')">
+        Title is required
+      </mat-error>
+    </mat-form-field>
+
+    <!-- Job Description -->
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Job Description</mat-label>
+      <input matInput formControlName="descreption" placeholder="Enter job description" />
+    </mat-form-field>
+
+<!-- Department -->
+<mat-form-field appearance="outline" class="full-width">
+  <mat-label>Department</mat-label>
+  <mat-select formControlName="deparId">
+    <mat-option value="">-- Select Department --</mat-option>
+    <mat-option *ngFor="let dept of departments" [value]="dept.id">
+      {{ dept.name }}
+    </mat-option>
+  </mat-select>
+  <mat-error *ngIf="form.get('deparId')?.invalid && form.get('deparId')?.touched">
+    Department is required
+  </mat-error>
+</mat-form-field>
+
+  </form>
+</mat-dialog-content>
+
+<mat-dialog-actions class="dialog-actions" align="end">
+  <button mat-button class="btn-cancel" (click)="dialogRef.close()">Cancel</button>
+  <button mat-flat-button class="btn-save" (click)="save()" [disabled]="form.invalid || mode === 'view'">
+    {{ mode === 'add' ? 'Add' : 'Update' }}
+  </button>
+</mat-dialog-actions>

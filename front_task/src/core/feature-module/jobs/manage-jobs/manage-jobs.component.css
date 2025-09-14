@@ -1,0 +1,73 @@
+/* الكارد الأبيض للـ Toolbar */
+.toolbar-card {
+  background-color: #fff;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* الفورم اللي فيها البحث والاضافة */
+.search-add-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+  align-items: center;
+}
+
+/* حقل البحث */
+.search-field {
+  flex: 1;
+  min-width: 200px;
+}
+
+/* زر الاضافة */
+.add-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* الجدول */
+.table-container {
+  margin: 20px;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ccc;
+}
+
+/* ليبل لا يوجد بيانات */
+.no-data {
+  text-align: center;
+  font-weight: bold;
+  color: #d32f2f;
+  padding: 1rem 0;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .search-add-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .add-btn {
+    justify-content: center;
+  }
+
+  .table th,
+  .table td {
+    padding: 8px;
+  }
+}

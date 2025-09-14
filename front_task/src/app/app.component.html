@@ -1,0 +1,6 @@
+  <app-navbar *ngIf="!isAuthPage()"></app-navbar>
+<div *ngIf="loading$ | async" class="loader-overlay">
+  <mat-spinner diameter="50"></mat-spinner>
+</div>
+
+    <router-outlet></router-outlet>

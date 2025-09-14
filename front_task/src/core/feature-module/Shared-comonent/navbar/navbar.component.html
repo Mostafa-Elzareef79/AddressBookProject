@@ -1,0 +1,17 @@
+<nav class="navbar">
+  <a routerLink="/home" routerLinkActive="active">
+    <mat-icon>home</mat-icon> Home
+  </a>
+
+  <a routerLink="/jobs" routerLinkActive="active">
+    <mat-icon>work</mat-icon> Jobs
+  </a>
+
+  <a routerLink="/department" routerLinkActive="active">
+    <mat-icon>business</mat-icon> Department
+  </a>
+
+    <button class="logout-btn" matTooltip="Logout" matTooltipPosition="below" (click)="logout()">
+    <mat-icon>logout</mat-icon>
+  </button>
+</nav>

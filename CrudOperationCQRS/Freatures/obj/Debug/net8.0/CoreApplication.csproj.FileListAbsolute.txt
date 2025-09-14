@@ -1,0 +1,40 @@
+E:\Projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\CoreApplication.deps.json
+E:\Projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\CoreApplication.runtimeconfig.json
+E:\Projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\CoreApplication.dll
+E:\Projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\CoreApplication.pdb
+E:\Projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\resourses.dll
+E:\Projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\shared.dll
+E:\Projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\resourses.pdb
+E:\Projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\shared.pdb
+E:\Projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\en-US\resourses.resources.dll
+E:\Projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.csproj.AssemblyReference.cache
+E:\Projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.AssemblyInfoInputs.cache
+E:\Projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.AssemblyInfo.cs
+E:\Projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.csproj.CoreCompileInputs.cache
+E:\Projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.csproj.CopyComplete
+E:\Projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.dll
+E:\Projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\refint\CoreApplication.dll
+E:\Projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.pdb
+E:\Projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.genruntimeconfig.cache
+E:\Projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\ref\CoreApplication.dll
+K:\my projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\CoreApplication.deps.json
+K:\my projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\CoreApplication.runtimeconfig.json
+K:\my projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\CoreApplication.dll
+K:\my projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\CoreApplication.pdb
+K:\my projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\resourses.dll
+K:\my projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\shared.dll
+K:\my projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\resourses.pdb
+K:\my projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\shared.pdb
+K:\my projects\CrudOperationCQRS\Freatures\bin\Debug\net8.0\en-US\resourses.resources.dll
+K:\my projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.csproj.AssemblyReference.cache
+K:\my projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.GeneratedMSBuildEditorConfig.editorconfig
+K:\my projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.AssemblyInfoInputs.cache
+K:\my projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.AssemblyInfo.cs
+K:\my projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.csproj.CoreCompileInputs.cache
+K:\my projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreAppl.3B7A61D8.Up2Date
+K:\my projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.dll
+K:\my projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\refint\CoreApplication.dll
+K:\my projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.pdb
+K:\my projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\CoreApplication.genruntimeconfig.cache
+K:\my projects\CrudOperationCQRS\Freatures\obj\Debug\net8.0\ref\CoreApplication.dll

@@ -1,0 +1,345 @@
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.csproj.AssemblyReference.cache
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.AssemblyInfoInputs.cache
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.AssemblyInfo.cs
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.csproj.CoreCompileInputs.cache
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.MvcApplicationPartsAssemblyInfo.cs
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.MvcApplicationPartsAssemblyInfo.cache
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\appsettings.Development.json
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\appsettings.json
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CrudOperationCQRS.exe
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CrudOperationCQRS.deps.json
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CrudOperationCQRS.runtimeconfig.json
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CrudOperationCQRS.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CrudOperationCQRS.pdb
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Azure.Core.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Azure.Identity.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Castle.Core.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\FluentValidation.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Humanizer.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\MediatR.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\MediatR.Contracts.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Proxies.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.ClientModel.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.CodeDom.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Formats.Asn1.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Memory.Data.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CoreApplication.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\precistance.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\resourses.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\shared.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\resourses.pdb
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\precistance.pdb
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\shared.pdb
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CoreApplication.pdb
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\en-US\resourses.resources.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\staticwebassets.build.json
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\staticwebassets.development.json
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\staticwebassets\msbuild.CrudOperationCQRS.Microsoft.AspNetCore.StaticWebAssets.props
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\staticwebassets\msbuild.build.CrudOperationCQRS.props
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.CrudOperationCQRS.props
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.CrudOperationCQRS.props
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\staticwebassets.pack.json
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\scopedcss\bundle\CrudOperationCQRS.styles.css
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.csproj.CopyComplete
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\refint\CrudOperationCQRS.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.pdb
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.genruntimeconfig.cache
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\ref\CrudOperationCQRS.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CrudOperationCQRS.staticwebassets.runtime.json
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\EPPlus.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\EPPlus.Interfaces.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.IO.RecyclableMemoryStream.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Security.Cryptography.Xml.dll
+E:\Projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\appsettings.Development.json
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\appsettings.json
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CrudOperationCQRS.staticwebassets.runtime.json
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CrudOperationCQRS.staticwebassets.endpoints.json
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CrudOperationCQRS.exe
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CrudOperationCQRS.deps.json
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CrudOperationCQRS.runtimeconfig.json
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CrudOperationCQRS.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CrudOperationCQRS.pdb
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Azure.Core.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Azure.Identity.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Castle.Core.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\EPPlus.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\EPPlus.Interfaces.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\FluentValidation.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Humanizer.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\MediatR.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\MediatR.Contracts.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Proxies.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.IO.RecyclableMemoryStream.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.OpenApi.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Mono.TextTemplating.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.ClientModel.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.CodeDom.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Composition.Convention.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Composition.Hosting.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Composition.Runtime.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Composition.TypedParts.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Drawing.Common.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Memory.Data.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Runtime.Caching.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Security.Permissions.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\System.Windows.Extensions.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CoreApplication.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\precistance.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\resourses.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\shared.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\resourses.pdb
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\precistance.pdb
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\shared.pdb
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\CoreApplication.pdb
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\en-US\resourses.resources.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.csproj.AssemblyReference.cache
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\rpswa.dswa.cache.json
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.GeneratedMSBuildEditorConfig.editorconfig
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.AssemblyInfoInputs.cache
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.AssemblyInfo.cs
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.csproj.CoreCompileInputs.cache
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.MvcApplicationPartsAssemblyInfo.cs
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.MvcApplicationPartsAssemblyInfo.cache
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\rjimswa.dswa.cache.json
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\scopedcss\bundle\CrudOperationCQRS.styles.css
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\staticwebassets.build.json
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\staticwebassets.build.json.cache
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\staticwebassets.development.json
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOper.00DAC562.Up2Date
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\refint\CrudOperationCQRS.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.pdb
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\CrudOperationCQRS.genruntimeconfig.cache
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\obj\Debug\net8.0\ref\CrudOperationCQRS.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\EPPlus.System.Drawing.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win\lib\net7.0\Microsoft.Win32.SystemEvents.dll
+K:\my projects\CrudOperationCQRS\CrudOperationCQRS\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Drawing.Common.dll

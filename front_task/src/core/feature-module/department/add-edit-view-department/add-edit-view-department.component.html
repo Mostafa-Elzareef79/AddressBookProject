@@ -1,0 +1,30 @@
+<div class="dialog-header">
+  <h2 class="dialog-title">{{ title }}</h2>
+  <button mat-icon-button class="close-btn" aria-label="Close" (click)="dialogRef.close()">
+    <mat-icon>close</mat-icon>
+  </button>
+</div>
+
+<mat-dialog-content class="dialog-content">
+  <form [formGroup]="form" class="form-container">
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Department Name</mat-label>
+      <input matInput formControlName="name" placeholder="Enter department name" />
+      <mat-error *ngIf="form.get('name')?.hasError('required')">
+        Name is required
+      </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Department Description</mat-label>
+      <input matInput formControlName="descreption" placeholder="Enter department description" />
+    </mat-form-field>
+  </form>
+</mat-dialog-content>
+
+<mat-dialog-actions class="dialog-actions" align="end" *ngIf="mode !== 'view'">
+  <button mat-button (click)="dialogRef.close()" class="btn-cancel">Cancel</button>
+  <button mat-flat-button color="primary" class="btn-save" (click)="save()" [disabled]="form.invalid">
+    {{ mode === 'add' ? 'Add' : 'Update' }}
+  </button>
+</mat-dialog-actions>

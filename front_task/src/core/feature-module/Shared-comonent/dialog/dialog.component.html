@@ -1,0 +1,33 @@
+<div class="dialog-header">
+  <h2 mat-dialog-title class="dialog-title">{{ data.title }}</h2>
+  <button mat-icon-button class="close-btn" aria-label="Close" (click)="onCancel()">
+    <mat-icon>close</mat-icon>
+  </button>
+</div>
+
+<mat-dialog-content class="dialog-content">
+  <p class="message">{{ data.message }}</p>
+</mat-dialog-content>
+
+<mat-dialog-actions class="dialog-actions" align="end">
+  <button
+    *ngIf="data.showCancelButton !== false"
+    mat-button
+    (click)="onCancel()"
+    type="button"
+    class="btn-cancel"
+    aria-label="Cancel">
+    {{ data.cancelButton || 'Cancel' }}
+  </button>
+
+  <button
+    *ngIf="data.showConfrimButton !== false"
+    mat-flat-button
+    color="warn"
+    (click)="onConfirm()"
+    type="button"
+    class="btn-confirm"
+    aria-label="Confirm">
+    {{ data.confrimButton || 'Confirm' }}
+  </button>
+</mat-dialog-actions>

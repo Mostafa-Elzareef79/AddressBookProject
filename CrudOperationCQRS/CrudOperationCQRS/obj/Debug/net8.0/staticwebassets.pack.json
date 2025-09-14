@@ -1,0 +1,57 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\Projects\\CrudOperationCQRS\\CrudOperationCQRS\\wwwroot\\Uploads\\21d743bd-521c-47be-8f47-047eb2939b53.jfif",
+      "PackagePath": "staticwebassets\\Uploads\\21d743bd-521c-47be-8f47-047eb2939b53.jfif"
+    },
+    {
+      "Id": "E:\\Projects\\CrudOperationCQRS\\CrudOperationCQRS\\wwwroot\\Uploads\\62671feb-e36e-46f9-9bc2-77a7d1e8afcd.png",
+      "PackagePath": "staticwebassets\\Uploads\\62671feb-e36e-46f9-9bc2-77a7d1e8afcd.png"
+    },
+    {
+      "Id": "E:\\Projects\\CrudOperationCQRS\\CrudOperationCQRS\\wwwroot\\Uploads\\66a11eab-e02a-48b2-8771-786e2beddb3d.png",
+      "PackagePath": "staticwebassets\\Uploads\\66a11eab-e02a-48b2-8771-786e2beddb3d.png"
+    },
+    {
+      "Id": "E:\\Projects\\CrudOperationCQRS\\CrudOperationCQRS\\wwwroot\\Uploads\\66d9568b-ebf7-4d19-82ca-f22409a7a9fb.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\66d9568b-ebf7-4d19-82ca-f22409a7a9fb.jpg"
+    },
+    {
+      "Id": "E:\\Projects\\CrudOperationCQRS\\CrudOperationCQRS\\wwwroot\\Uploads\\8353f3fc-911e-4344-92a8-4e414655b630.png",
+      "PackagePath": "staticwebassets\\Uploads\\8353f3fc-911e-4344-92a8-4e414655b630.png"
+    },
+    {
+      "Id": "E:\\Projects\\CrudOperationCQRS\\CrudOperationCQRS\\wwwroot\\Uploads\\96648417-5039-409b-8333-3b8be95eac07.png",
+      "PackagePath": "staticwebassets\\Uploads\\96648417-5039-409b-8333-3b8be95eac07.png"
+    },
+    {
+      "Id": "E:\\Projects\\CrudOperationCQRS\\CrudOperationCQRS\\wwwroot\\Uploads\\b160fdd4-7ed8-471b-93c9-c605993f180f.png",
+      "PackagePath": "staticwebassets\\Uploads\\b160fdd4-7ed8-471b-93c9-c605993f180f.png"
+    },
+    {
+      "Id": "E:\\Projects\\CrudOperationCQRS\\CrudOperationCQRS\\wwwroot\\Uploads\\cc0ba7ca-eeb6-4c56-bc0b-76c4b64237eb.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\cc0ba7ca-eeb6-4c56-bc0b-76c4b64237eb.jpg"
+    },
+    {
+      "Id": "E:\\Projects\\CrudOperationCQRS\\CrudOperationCQRS\\wwwroot\\Uploads\\e54f3eee-529b-440d-9b86-6f9acf3a9c40.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\e54f3eee-529b-440d-9b86-6f9acf3a9c40.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.CrudOperationCQRS.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.CrudOperationCQRS.props",
+      "PackagePath": "build\\CrudOperationCQRS.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.CrudOperationCQRS.props",
+      "PackagePath": "buildMultiTargeting\\CrudOperationCQRS.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.CrudOperationCQRS.props",
+      "PackagePath": "buildTransitive\\CrudOperationCQRS.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

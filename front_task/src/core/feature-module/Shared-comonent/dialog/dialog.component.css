@@ -1,0 +1,64 @@
+:host {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* الهيدر مع زر الإغلاق */
+.dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  background-color: #f5f5f5;
+}
+
+.dialog-title {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+/* زر X أعلى يمين */
+.close-btn {
+  color: rgba(0, 0, 0, 0.54);
+}
+
+/* محتوى الرسالة */
+.dialog-content {
+  padding: 1rem;
+  .message {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+}
+
+/* أزرار Cancel و Confirm */
+.dialog-actions {
+  padding: 0.5rem 1rem;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+
+  .btn-cancel {
+    color: rgba(0, 0, 0, 0.87);
+  }
+
+  .btn-confirm {
+    background-color: #d32f2f; 
+    color: #fff;
+    &:hover {
+      background-color: #b71c1c;
+    }
+  }
+}
+
+/* responsive tweaks */
+@media (max-width: 420px) {
+  :host {
+    max-width: 95%;
+  }
+}

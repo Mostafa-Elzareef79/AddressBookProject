@@ -1,0 +1,132 @@
+<mat-dialog-content class="dialog-content">
+  <!-- Header -->
+  <div class="dialog-header">
+    <h2 class="dialog-title">{{ title }}</h2>
+    <button type="button" class="close-btn" (click)="dialogRef.close()">
+      <mat-icon>close</mat-icon>
+    </button>
+  </div>
+
+  <!-- Form -->
+  <form [formGroup]="form" (ngSubmit)="save()" class="form-container">
+
+    <!-- Full Name -->
+    <mat-form-field appearance="outline" class="full-width" style="margin-top: 12px;">
+      <mat-label>Full Name</mat-label>
+      <input matInput formControlName="fullName" />
+      <mat-error *ngIf="form.get('fullName')?.invalid && form.get('fullName')?.touched">
+        Full Name is required
+      </mat-error>
+    </mat-form-field>
+
+    <!-- Department -->
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Department</mat-label>
+      <mat-select formControlName="departmentId">
+        <mat-option value="">-- Select Department --</mat-option>
+        <mat-option *ngFor="let dept of departments" [value]="dept.id">
+          {{ dept.name }}
+        </mat-option>
+      </mat-select>
+      <mat-error *ngIf="form.get('departmentId')?.invalid && form.get('departmentId')?.touched">
+        Department is required
+      </mat-error>
+    </mat-form-field>
+
+    <!-- Job -->
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Job</mat-label>
+      <mat-select formControlName="jobId" [disabled]="!jobs.length">
+        <mat-option value="">-- Select Job --</mat-option>
+        <mat-option *ngFor="let job of jobs" [value]="job.id">
+          {{ job.name }}
+        </mat-option>
+      </mat-select>
+      <mat-error *ngIf="form.get('jobId')?.invalid && form.get('jobId')?.touched">
+        Job is required
+      </mat-error>
+    </mat-form-field>
+
+    <!-- Mobile Number -->
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Mobile Number</mat-label>
+      <input matInput formControlName="mobileNumber" />
+      <mat-error *ngIf="form.get('mobileNumber')?.invalid && form.get('mobileNumber')?.touched">
+        Mobile Number is required
+      </mat-error>
+    </mat-form-field>
+
+    <!-- Date of Birth -->
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Date of Birth</mat-label>
+      <input matInput [matDatepicker]="picker" formControlName="dateOfBirth" />
+      <mat-datepicker-toggle matSuffix [for]="picker"></mat-datepicker-toggle>
+      <mat-datepicker #picker></mat-datepicker>
+      <mat-error *ngIf="form.get('dateOfBirth')?.invalid && form.get('dateOfBirth')?.touched">
+        Date of Birth is required
+      </mat-error>
+    </mat-form-field>
+
+    <!-- Email -->
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Email</mat-label>
+      <input matInput type="email" formControlName="email" />
+      <mat-error *ngIf="form.get('email')?.errors?.['required'] && form.get('email')?.touched">
+        Email is required
+      </mat-error>
+      <mat-error *ngIf="form.get('email')?.errors?.['email'] && form.get('email')?.touched">
+        Please enter a valid email
+      </mat-error>
+    </mat-form-field>
+
+    <!-- Password -->
+    <mat-form-field *ngIf="mode === 'add' || mode === 'edit'" appearance="outline" class="full-width">
+      <mat-label>Password</mat-label>
+      <input matInput type="password" formControlName="password" />
+      <mat-error *ngIf="form.get('password')?.invalid && form.get('password')?.touched">
+        Password is required
+      </mat-error>
+    </mat-form-field>
+
+    <!-- Address -->
+    <mat-form-field class="full-width" appearance="outline">
+      <mat-label>Address</mat-label>
+      <textarea matInput formControlName="address"></textarea>
+      <mat-error *ngIf="form.get('address')?.invalid && form.get('address')?.touched">
+        Address is required
+      </mat-error>
+    </mat-form-field>
+
+    <mat-form-field class="full-width" appearance="outline">
+        <mat-label>Photo</mat-label>
+        <input matInput [value]="form.get('photoName')?.value" readonly />
+    
+      <!-- زر الرفع يظهر فقط في add/edit -->
+      <button *ngIf="!form.get('photoUrl')?.value && (mode === 'add' || mode === 'edit')"
+              type="button" mat-icon-button matSuffix color="primary"
+              (click)="fileInput.click()">
+        <mat-icon>cloud_upload</mat-icon>
+      </button>
+    
+      <!-- عرض الصورة يظهر دائمًا لو في صورة -->
+      <ng-container *ngIf="form.get('photoUrl')?.value">
+        <button mat-icon-button matSuffix color="accent" type="button" (click)="viewImage()">
+          <mat-icon>visibility</mat-icon>
+        </button>
+    
+        <!-- زر الحذف يظهر فقط في add/edit -->
+        <button *ngIf="mode === 'add' || mode === 'edit'" mat-icon-button matSuffix color="warn" type="button" (click)="removeImage()">
+          <mat-icon>delete</mat-icon>
+        </button>
+      </ng-container>
+    </mat-form-field>
+
+    <input type="file" #fileInput hidden (change)="onFileSelected($event)" accept="image/*" />
+
+    <!-- Actions -->
+    <div class="dialog-actions" *ngIf="mode !== 'view'">
+      <button mat-button class="btn-cancel" (click)="dialogRef.close()">Cancel</button>
+      <button mat-flat-button class="btn-save" type="submit">Save</button>
+    </div>
+  </form>
+</mat-dialog-content>

@@ -1,0 +1,41 @@
+<div class="form-container">
+  <h2>Login</h2>
+  <form [formGroup]="signInForm" (ngSubmit)="login()" autocomplete="off">
+
+    <!-- Email -->
+    <label>Email</label>
+    <input
+      type="text"
+      formControlName="email"
+      placeholder="Enter email"
+    />
+    <div class="error" *ngIf="(isSubmitted || email?.touched) && email?.errors">
+      <span *ngIf="email?.errors?.['required']">
+        Email is required.
+      </span>
+      <span *ngIf="email?.errors?.['email']">
+        Please enter a valid email.
+      </span>
+    </div>
+
+    <!-- Password -->
+    <label>Password</label>
+    <input
+      type="password"
+      formControlName="password"
+      placeholder="Enter password"
+    />
+    <div class="error" *ngIf="(isSubmitted || password?.touched) && password?.errors">
+      <span *ngIf="password?.errors?.['required']">
+        Password is required.
+      </span>
+      <span *ngIf="password?.errors?.['minlength']">
+        Password must be at least 4 characters.
+      </span>
+    </div>
+
+    <!-- Buttons -->
+    <button type="submit">Sign in</button>
+    <button type="button" (click)="navigate()">Sign up</button>
+  </form>
+</div>

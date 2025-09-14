@@ -1,0 +1,95 @@
+<div class="form-container">
+  <h2>Register</h2>
+  <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+
+    <!-- Username -->
+    <label>Username</label>
+    <input formControlName="username" placeholder="Enter username" />
+    <div class="error" *ngIf="registerForm.get('username')?.touched">
+      <span *ngIf="registerForm.get('username')?.errors?.['required']">
+        Username is required.
+      </span>
+      <span *ngIf="registerForm.get('username')?.errors?.['minlength']">
+        Username must be at least 3 characters.
+      </span>
+    </div>
+
+    <!-- Phone -->
+    <label>Phone Number</label>
+    <input formControlName="phoneNumber" placeholder="Enter phone number" />
+    <div class="error" *ngIf="registerForm.get('phoneNumber')?.touched">
+      <span *ngIf="registerForm.get('phoneNumber')?.errors?.['required']">
+        Phone number is required.
+      </span>
+      <span *ngIf="registerForm.get('phoneNumber')?.errors?.['pattern']">
+        Phone number must be exactly 11 digits.
+      </span>
+    </div>
+
+    <!-- Email -->
+    <label>Email</label>
+    <input formControlName="email" placeholder="Enter email" />
+    <div class="error" *ngIf="registerForm.get('email')?.touched">
+      <span *ngIf="registerForm.get('email')?.errors?.['required']">
+        Email is required.
+      </span>
+      <span *ngIf="registerForm.get('email')?.errors?.['email']">
+        Please enter a valid email.
+      </span>
+    </div>
+
+ <!-- Password -->
+<label>Password</label>
+<div class="password-wrapper">
+  <input
+    [type]="hidePassword ? 'password' : 'text'"
+    formControlName="password"
+    placeholder="Enter password"
+  />
+  <mat-icon class="toggle-icon" (click)="hidePassword = !hidePassword">
+    {{ hidePassword ? 'visibility_off' : 'visibility' }}
+  </mat-icon>
+</div>
+
+<div class="error" *ngIf="registerForm.get('password')?.touched">
+  <span *ngIf="registerForm.get('password')?.errors?.['required']">
+    Password is required.
+  </span>
+  <span *ngIf="registerForm.get('password')?.errors?.['minlength']">
+    Password must be at least 6 characters.
+  </span>
+  <span *ngIf="registerForm.get('password')?.errors?.['pattern']">
+    Password must contain lowercase, uppercase, numbers, and special character.
+  </span>
+</div>
+
+
+   <!-- Confirm Password -->
+<label>Confirm Password</label>
+<div class="password-wrapper">
+  <input
+    [type]="hideConfirmPassword ? 'password' : 'text'"
+    formControlName="confirmPassword"
+    placeholder="Confirm password"
+  />
+  <mat-icon
+    class="toggle-icon"
+   (click)="hideConfirmPassword = !hideConfirmPassword"
+  >
+    {{ hideConfirmPassword ? 'visibility_off' : 'visibility' }}
+  </mat-icon>
+</div>
+
+<div class="error" *ngIf="registerForm.get('confirmPassword')?.touched">
+  <span *ngIf="registerForm.get('confirmPassword')?.errors?.['required']">
+    Confirm password is required.
+  </span>
+  <span *ngIf="registerForm.hasError('mismatch')">
+    Passwords do not match.
+  </span>
+</div>
+
+
+    <button type="submit">Register</button>
+  </form>
+</div>
